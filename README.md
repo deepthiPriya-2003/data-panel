@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# DataPanel 
 
-## Getting Started
+A modern dashboard built using **Next.js, Material UI, Zustand, and DummyJSON API** with authentication, users management, and products management features.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Authentication
+- Admin login using DummyJSON API
+- Token-based authentication
+- Protected routes (Dashboard, Users, Products)
+- Persistent login using localStorage + Zustand
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Users Module
+- Users list in Material UI table
+- Search users with debounce
+- Pagination support
+- Clickable user row → User details page
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+### Products Module
+- Products grid layout (responsive cards)
+- Search products (debounced)
+- Category filtering
+- Pagination (API-based)
+- Product detail page
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### State Management (Zustand)
+- Auth state (user + token)
+- Users state management
+- Products state management
+- Async API calls handled inside stores
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### UI/UX
+- Material UI components
+- Responsive design
+- Clean admin dashboard layout
+- Navigation using AppBar
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+### Performance Optimization
+- Debounced search (prevents API spam)
+- Pagination using API (limit & skip)
+- Conditional rendering based on mode (all / search / category)
+
+---
+
+## Tech Stack
+
+- Next.js (App Router)
+- React.js
+- Material UI (MUI)
+- Zustand
+- Axios
+- DummyJSON API
+
+---
+
+## Demo Credentials 
+
+- (Username: emilys, Password: emilyspass ) or any user from: https://dummyjson.com/users .
+
+
+## Future Improvements
+
+The application is currently functional with core features implemented. Further enhancements planned include:
+- Improved UI styling with advanced Material UI theming
+- Enhanced loading states and skeleton screens
+- Dark mode support
+- Performance optimizations for large datasets  
+
+
+## Setup Instructions
+
+1. Clone the repository
+- git clone repo
+- cd data-panel
+2. Install dependencies
+- npm install
+3. Run the development server
+- npm run dev
+4. Open in browser
+- http://localhost:3000
